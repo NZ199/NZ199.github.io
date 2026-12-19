@@ -156,13 +156,17 @@ header.top nav a:hover::after{transform:scaleX(1)}
 .run .dot{width:9px;height:9px;border-radius:50%;background:var(--code-pass);margin-right:10px;animation:pulse 1.6s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--code-pass)}100%{box-shadow:0 0 0 12px transparent}}
 @media (prefers-reduced-motion:reduce){.run .meter b{animation:none;width:100%}.run .dot,.run .tb span::after{animation:none}}
+  html{scroll-padding-top:84px}
+header.top{display:block;padding:0;position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .hdr{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:16px;padding-bottom:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:14;background:var(--bg)}
 </style>
 </head>
 <body>
 <div class="bar" id="bar"></div>
 <div class="blob a"></div><div class="blob b"></div>
-<div class="wrap">
-  <header class="top">
+<header class="top">
+  <div class="wrap hdr">
     <strong style="font-family:'Bricolage Grotesque',sans-serif;font-size:20px">Nouf Alsubhi</strong>
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
@@ -170,8 +174,10 @@ header.top nav a:hover::after{transform:scaleX(1)}
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
-    </nav>
+</nav>
+  </div>
   </header>
+<div class="wrap">
 
   <main>
     <div class="hero">
