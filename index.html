@@ -156,10 +156,17 @@ header.top nav a:hover::after{transform:scaleX(1)}
 .run .dot{width:9px;height:9px;border-radius:50%;background:var(--code-pass);margin-right:10px;animation:pulse 1.6s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--code-pass)}100%{box-shadow:0 0 0 12px transparent}}
 @media (prefers-reduced-motion:reduce){.run .meter b{animation:none;width:100%}.run .dot,.run .tb span::after{animation:none}}
-  html{scroll-padding-top:84px}
+html{scroll-padding-top:84px}
 header.top{display:block;padding:0;position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header.top .hdr{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:16px;padding-bottom:16px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:14;background:var(--bg)}
+.btn.sm{display:inline-flex;align-items:center;gap:10px;clip-path:none;border-radius:10px;padding:10px 16px;margin-bottom:16px;font-family:"Instrument Sans",system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:0;color:var(--accent);background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .25s,background .25s,color .25s,transform .25s}
+.btn.sm::before,.btn.sm::after{display:none}
+.btn.sm svg{width:18px;height:18px;flex:none}
+.btn.sm .go{transition:transform .25s}
+.btn.sm:hover,.btn.sm:focus-visible{background:var(--accent);color:var(--bg);box-shadow:inset 0 0 0 1px var(--accent);transform:translateY(-2px)}
+.btn.sm:hover .go{transform:translate(3px,-3px)}
+.btn.sm:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -213,6 +220,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <ul>
           <li>Tested software with JMeter through complete system testing, test reporting and bug reports.</li>
           <li>Worked with a team to show proficiency in validation and testing.</li>
+                  <a class="btn sm" href="https://github.com/NZ199/OOP-GymSubscribe" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View project<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </ul>
         <ul class="tags"><li>JMeter</li><li>System testing</li><li>Bug reports</li></ul>
       </div>
